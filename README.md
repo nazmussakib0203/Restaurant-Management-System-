@@ -1,0 +1,1 @@
+A Java-based Restaurant Management System to manage restaurant operations, including menu management, customer orders, and billing. The system simplifies daily restaurant activities through an organized interface and structured functionality.
